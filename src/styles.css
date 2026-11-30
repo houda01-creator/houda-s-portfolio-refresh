@@ -61,8 +61,8 @@
   /* Screen approximations of Houda's uncoated Pantone references. */
   --pantone-2411-u: #4a614b;
   --pantone-2347-u: #ef4536;
-  --pantone-p179-1-u: #f2f4f2;
-  --background: var(--pantone-p179-1-u);
+  --white: #ffffff;
+  --background: var(--white);
   --foreground: #253026;
   --card: #ffffff;
   --card-foreground: var(--foreground);
@@ -71,7 +71,7 @@
   --primary: var(--pantone-2411-u);
   --primary-foreground: #ffffff;
   --primary-soft: #dee5de;
-  --secondary: #e8ece8;
+  --secondary: #f1f4f1;
   --secondary-foreground: var(--foreground);
   --muted: var(--secondary);
   --muted-foreground: #59625a;

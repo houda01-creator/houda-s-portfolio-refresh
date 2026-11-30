@@ -60,7 +60,7 @@
   --radius: 0.875rem;
   /* Screen approximations of Houda's uncoated Pantone references. */
   --pantone-2411-u: #4a614b;
-  --pantone-2347-u: #ef4536;
+  --pantone-chive-blossom: #7e5e9a;
   --white: #ffffff;
   --background: var(--white);
   --foreground: #253026;
@@ -75,8 +75,8 @@
   --secondary-foreground: var(--foreground);
   --muted: var(--secondary);
   --muted-foreground: #59625a;
-  --accent: var(--pantone-2347-u);
-  --accent-foreground: #922a21;
+  --accent: var(--pantone-chive-blossom);
+  --accent-foreground: #64497d;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: #d0d7d0;
@@ -253,11 +253,11 @@
 }
 .intro-bubble {
   background: var(--accent);
-  color: var(--foreground);
+  color: var(--white);
   animation: bubble-pop 1.25s cubic-bezier(0.65, 0, 0.35, 1) forwards;
 }
 .intro-letter {
-  color: var(--foreground);
+  color: var(--white);
   animation: bubble-letter 1.1s ease forwards;
 }
 .intro-ring {

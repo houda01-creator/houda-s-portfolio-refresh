@@ -335,7 +335,7 @@ html { scroll-behavior: smooth; }
 }
 #engagements {
   --foreground: var(--pantone-2411-u);
-  --primary: var(--pantone-p179-1-u);
+  --primary: var(--white);
 }
 #top .eyebrow { color: var(--accent-foreground); }
 #top .marquee-track > span > span { background: var(--accent); }

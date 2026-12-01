@@ -37,7 +37,14 @@ export function Hero() {
               </span>
             </span>
             <span className="rise block" style={d(400)}>
-              ou en stage de 6 mois
+              ou en{" "}
+              <span className="relative inline-block italic text-primary pb-[0.09em]">
+                stage de 6 mois
+                <span
+                  className="underline-draw absolute -bottom-1 left-0 h-[3px] w-full rounded-full bg-primary/60"
+                  style={{ "--ud": "2.15s" } as React.CSSProperties}
+                />
+              </span>
             </span>
             <span className="rise block" style={d(520)}>
               dès décembre 2026.

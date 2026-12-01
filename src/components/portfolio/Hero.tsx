@@ -15,8 +15,8 @@ export function Hero() {
       <div className="container-page relative grid items-center gap-14 pb-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-10">
           <div className="rise flex flex-wrap items-center gap-3" style={d(0)}>
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-ink-soft">
-              <span className="pulse-dot h-2 w-2 rounded-full bg-success" />
+            <span className="inline-flex items-center gap-2 rounded-full bg-accent px-3 py-1.5 text-xs font-medium text-primary-foreground">
+              <span className="pulse-dot h-2 w-2 rounded-full bg-primary-foreground" />
               Disponible · {profile.school}
             </span>
           </div>

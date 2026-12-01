@@ -7,9 +7,10 @@ const d = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
-      {/* Soft ambient bubbles */}
-      <div aria-hidden="true" className="glow-blob parallax absolute -right-32 -top-24 h-[34rem] w-[34rem]" style={{ "--speed": "0.25" } as React.CSSProperties} />
-      <div aria-hidden="true" className="glow-blob parallax absolute -left-40 top-[60%] h-[22rem] w-[22rem] opacity-60" style={{ "--speed": "-0.15" } as React.CSSProperties} />
+      {/* Soft ambient colour wash */}
+      <div aria-hidden="true" className="hero-wash" />
+      <div aria-hidden="true" className="glow-blob glow-blob--accent parallax absolute -right-32 -top-24 h-[34rem] w-[34rem]" style={{ "--speed": "0.25" } as React.CSSProperties} />
+      <div aria-hidden="true" className="glow-blob glow-blob--green parallax absolute -left-40 top-[60%] h-[22rem] w-[22rem] opacity-70" style={{ "--speed": "-0.15" } as React.CSSProperties} />
 
       <div className="container-page relative grid items-center gap-14 pb-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-10">

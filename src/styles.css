@@ -226,6 +226,23 @@
   }
 }
 
+/* ---------- Hero colour wash: fills the empty space above the headline ---------- */
+.hero-wash {
+  position: absolute;
+  inset: -6rem 0 auto 0;
+  height: 54rem;
+  pointer-events: none;
+  background:
+    radial-gradient(46rem 30rem at 6% 0%, color-mix(in srgb, var(--pantone-2411-u) 21%, transparent), transparent 74%),
+    radial-gradient(40rem 28rem at 88% 14%, color-mix(in srgb, var(--pantone-chive-blossom) 17%, transparent), transparent 74%);
+}
+.glow-blob--green {
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--pantone-2411-u) 20%, transparent), transparent 78%);
+}
+.glow-blob--accent {
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--pantone-chive-blossom) 22%, transparent), transparent 78%);
+}
+
 /* ---------- Intro bubble ---------- */
 @keyframes intro-overlay-out {
   to { opacity: 0; visibility: hidden; }

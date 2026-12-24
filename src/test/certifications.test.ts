@@ -3,18 +3,18 @@ import { describe, expect, it } from "vitest";
 import { certifications } from "@/data/portfolio";
 
 describe("Certifications", () => {
-  it("le programme McKinsey Forward ouvre son badge Credly", () => {
-    const forward = certifications.find((c) => c.title === "Forward Program");
+  it("le programme McKinsey.org Forward Program ouvre le certificat Google Drive", () => {
+    const forward = certifications.find((c) => c.title === "McKinsey.org Forward Program");
     expect(forward?.org).toBe("McKinsey.org");
     expect(forward?.date).toBe("déc.");
     expect(forward?.href).toBe(
-      "https://www.credly.com/badges/9291e866-37eb-4a98-a79e-c22659c43711/public_url",
+      "https://drive.google.com/file/d/1FQx6WdD5ax4_u4X_NCdL-ZKxTJkNB-qq/view?usp=drive_link",
     );
   });
 
   it("les certifications vont de la plus récente à la plus ancienne", () => {
     expect(certifications.map((c) => c.title)).toEqual([
-      "Forward Program",
+      "McKinsey.org Forward Program",
       "The African Data Economy in the Global Context",
       "Design of Experiments",
       "Consumer Understanding",

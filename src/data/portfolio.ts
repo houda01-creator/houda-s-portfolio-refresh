@@ -234,10 +234,10 @@ export const certifications: Certification[] = [
   {
     org: "McKinsey.org",
     date: "déc.",
-    title: "Forward Program",
+    title: "McKinsey.org Forward Program",
     body: "Programme en ligne pour développer des compétences pratiques : résolution de problèmes, communication influente, adaptabilité et bases du numérique.",
     tags: ["Résolution de problèmes", "Communication", "Adaptabilité"],
-    href: "https://www.credly.com/badges/9291e866-37eb-4a98-a79e-c22659c43711/public_url",
+    href: "https://drive.google.com/file/d/1FQx6WdD5ax4_u4X_NCdL-ZKxTJkNB-qq/view?usp=drive_link",
   },
   {
     org: "GIZ DataCipation",

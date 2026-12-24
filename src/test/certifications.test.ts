@@ -3,6 +3,29 @@ import { describe, expect, it } from "vitest";
 import { certifications } from "@/data/portfolio";
 
 describe("Certifications", () => {
+  it("le programme McKinsey Forward ouvre son badge Credly", () => {
+    const forward = certifications.find((c) => c.title === "Forward Program");
+    expect(forward?.org).toBe("McKinsey.org");
+    expect(forward?.date).toBe("déc.");
+    expect(forward?.href).toBe(
+      "https://www.credly.com/badges/9291e866-37eb-4a98-a79e-c22659c43711/public_url",
+    );
+  });
+
+  it("les certifications vont de la plus récente à la plus ancienne", () => {
+    expect(certifications.map((c) => c.title)).toEqual([
+      "Forward Program",
+      "The African Data Economy in the Global Context",
+      "Design of Experiments",
+      "Consumer Understanding",
+      "Project Management",
+      "Food Product Development",
+      "Successful Entrepreneur Training",
+      "Entrepreneuriat · Création de solutions",
+      "Entrepreneuriat · Génération d'idées",
+    ]);
+  });
+
   it("la certification GIZ DataCipation est listée avec son code de vérification", () => {
     const giz = certifications.find((c) => c.org === "GIZ DataCipation");
     expect(giz).toBeDefined();
